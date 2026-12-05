@@ -18,6 +18,9 @@ The theme uses the portal's `--image-filter` hook and covers ordinary inline ima
 
 ## Verification
 
+Version 1.0.1 passed the normal managed package review, apply and uninstall flow on an isolated SharpMUSH 1.1.4 game, using a local Git mirror. The theme and stylesheet were registered and the defaults remained unchanged. The isolate's existing same-ID theme was restored after the test.
+
+
 The same SVG filter was visually tested on portraits and room artwork in Chromium and used on a SharpMUSH 1.1.2 player beta. Browser captures confirmed that every opaque sampled artwork pixel was in the EGA palette. A local fixture also exercised the theme's image-filter switch and original-image viewer exclusion.
 
 No softcode objects, commands, permissions, or game data are installed. This theme-only package uses the repository's manifest/files validation rather than in-game softcode command assertions.
